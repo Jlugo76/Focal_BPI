@@ -1,0 +1,55 @@
+FOCAL FLOW · EDG — VERSIÓN INDEPENDIENTE
+=========================================
+
+No necesita ChatGPT, Internet ni instalar programas.
+
+1. Mantenga juntos estos tres archivos en la misma carpeta.
+2. Abra "Focal Flow.html" con Microsoft Edge o Google Chrome.
+3. Pulse "Vincular datos".
+4. Seleccione "datos-focal-flow.json" de esta misma carpeta.
+
+Desde ese momento, cada cambio se guarda automáticamente en el JSON:
+- Focal Points y backups.
+- Turnos de mañana y tarde.
+- Guardia.
+- La persona de Guardia es automáticamente el Main Focal de Buzón.
+- Con personal suficiente, esa persona no acumula ningún otro Focal o Backup.
+- Las repeticiones adicionales solo se permiten cuando vacaciones o libranzas
+  dejan al equipo sin personas suficientes y se eliminan al recuperar capacidad.
+- Vacaciones.
+
+Si mueve la carpeta a otro ordenador, vuelva a vincular el JSON. El navegador
+solicita esta confirmación por seguridad. Mientras no vincule el archivo, el
+portal conserva una copia de respaldo en el propio navegador.
+
+Al marcar vacaciones, la persona se retira inmediatamente de cualquier Focal,
+backup, turno o guardia y la semana completa se reorganiza.
+
+La sustitución busca primero personas que no tengan ninguna responsabilidad.
+Si no quedan personas libres, se priorizan Focals y Backups antes que turnos.
+Main y Backup del mismo servicio solo coincidirán como último recurso.
+
+El portal recuerda qué responsabilidades tenía cada persona antes de sus
+vacaciones. Cuando vuelve a marcarse como disponible, recupera automáticamente
+esas asignaciones y finaliza la sustitución temporal.
+
+GESTIÓN DEL EQUIPO
+------------------
+- Abra la pestaña "Equipo" para incorporar o retirar personas.
+- Las nuevas incorporaciones quedan disponibles y entran en las proyecciones.
+- Antes de retirar una persona se solicita confirmación.
+- Si tenía responsabilidades, se reasignan automáticamente antes de quitarla.
+- El grupo y sus cambios se guardan en el mismo datos-focal-flow.json.
+
+PREPARAR LA SEMANA SIGUIENTE
+----------------------------
+- El cuadrante principal muestra siempre el lunes-viernes de la semana siguiente.
+- El encabezado y el mensaje para Teams calculan las fechas automaticamente.
+- En "Próximas 4 semanas", seleccione la semana que quiera preparar.
+- Debajo de los Focals puede indicar manualmente turno de mañana, turno de
+  tarde y guardia.
+- Puede dejar los campos "Sin asignar" hasta conocer la cobertura.
+- Las asignaciones futuras se guardan en datos-focal-flow.json.
+- Al cambiar una cobertura futura, la propuesta de Focals se recalcula al instante.
+- Mientras haya otras personas disponibles, quien tenga turno o guardia no se propone tambien como Focal o Backup esa misma semana.
+- Si una persona sale del equipo, también se retira de coberturas futuras.
